@@ -4,10 +4,11 @@ const noteSchema = new Schema(
   {
     title: {
       type: String,
-      require: true
+      required: true
     },
-    description: {
+    content: {
       type:String,
+      required:true
     }
   },
   {timestamps:true} //createdAt, UpdatedAt
